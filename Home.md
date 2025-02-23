@@ -28,7 +28,7 @@ Tabel ini berisi informasi detail mengenai berbagai tempat coworking space, sepe
 - **City**: Kota tempat coworking space berada.
 - **Latitude & Longitude**: Koordinat geografis coworking space.
 - **Desctiption**: Informasi singkat mengenai coworking space.
-- **Rating**: 
+- **Rating**: Skor yang telah diberikan pengguna.
 - **Rating_source**: Sumber dari rating tersebut (misalnya, Google Maps).
 - **Price_range**: Kisaran harga yang ditawarkan oleh coworking space tersebut.
 - **Capacity**:  Jumlah Maksimal orang yang dapat ditampung dalam tempat tersebut.
