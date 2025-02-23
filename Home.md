@@ -14,7 +14,7 @@ Berikut adalah desain tampilan utama untuk platform Coworking Aggregator:
 - **What are you planning**: Pengguna dapat memilih jenis aktivitas (seperti Meeting, Workshop)
 - **Where**: Input lokasi.
 - **When**: Memilih waktu.
-- **Search Button*: Mencari coworking space sesuai filter yang telah dimasukkan.
+- **Search Button**: Mencari coworking space sesuai filter yang telah dimasukkan.
 
 # ERD Database
 Berikut adalah diagram Entity-Relationship (ERD) untuk sistem Coworking Aggregator:
