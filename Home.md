@@ -8,7 +8,7 @@ Berikut adalah desain tampilan utama untuk platform Coworking Aggregator:
 ## **Navigation Bar (Taskbar)**
 - **Popular Spaces**: Menampilkan daftar coworking space popular dengan rating tertinggi.
 - **About Us**: Informasi mengenai MeetHub.
-- **Open Map**: Membuka peta yang menampiljan coworking space.
+- **Open Map**: Membuka peta yang menampilkan coworking space.
 
 ## **Search Bar**
 - **What are you planning**: Pengguna dapat memilih jenis aktivitas (seperti Meeting, Workshop)
