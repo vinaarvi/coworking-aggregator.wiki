@@ -5,9 +5,16 @@ Berikut adalah desain tampilan utama untuk platform Coworking Aggregator:
 
 [Mockup Tampilan](https://www.figma.com/design/aXliwAL0v0qKQxx71ZBO23/MeetHub?node-id=0-1&t=xLrOaElrwJ1sFF2k-1)
 
-- **Fitur utama**: Pencarian coworking space berdasarkan aktivitas, lokasi, dan waktu.  
-- **Fitur 
-- **Tombol Search**: Untuk menampilkan hasil coworking space yang tersedia.  
+## **Navigation Bar (Taskbar)**
+- **Popular Spaces**: Menampilkan daftar coworking space popular dengan rating tertinggi.
+- **About Us**: Informasi mengenai MeetHub.
+- **Open Map**: Membuka peta yang menampiljan coworking space.
+
+## **Search Bar**
+- **What are you planning**: Pengguna dapat memilih jenis aktivitas (seperti Meeting, Workshop)
+- **Where**: Input lokasi.
+- **When**: Memilih waktu.
+- **Search Button*: Mencari coworking space sesuai filter yang telah dimasukkan.
 
 # ERD Database
 Berikut adalah diagram Entity-Relationship (ERD) untuk sistem Coworking Aggregator:
