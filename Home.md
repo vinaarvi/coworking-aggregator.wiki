@@ -1,4 +1,4 @@
-Welcome to the coworking-aggregator wiki!
+Welcome to the coworking-aggregator wiki! MeetHub adalah sebuah platform aggregator yang memudahkan pengguna untuk mencari dan menemukan ruang meeting dari berbagai coworking space dengan konsep mirip Airbnb, tetapi tanpa transaksi langsung di platform.
 
 # Mockup Tampilan Utama
 Berikut adalah desain tampilan utama untuk platform Coworking Aggregator:
